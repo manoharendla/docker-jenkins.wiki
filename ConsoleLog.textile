@@ -1,4 +1,7 @@
-$ docker build -t my-jenkins .
+`$ docker build -t my-jenkins .`
+
+***
+
 Sending build context to Docker daemon 3.072 kB
 Step 1/3 : FROM openshift/jenkins-2-centos7
 latest: Pulling from openshift/jenkins-2-centos7
@@ -13,13 +16,15 @@ e22e78690c3c: Pull complete
 54a9b7069684: Pull complete
 310bf9521593: Pull complete
 Digest: sha256:479d1df7a402d57ece188a90f23cd08accbeca1cfc053810f4a7f478c8ca3155
-Status: Downloaded newer image for openshift/jenkins-2-centos7:latest
- ---> b84808f5310f
-Step 2/3 : COPY plugins.txt /opt/openshift/configuration/plugins.txt
- ---> e62ed51bf601
+Status:  Downloaded newer image for openshift/jenkins-2-centos7:latest
+ --->    b84808f5310f
+
+Step 2/3 :   COPY plugins.txt /opt/openshift/configuration/plugins.txt
+ --->     e62ed51bf601
 Removing intermediate container 7055b4c89c15
+
 Step 3/3 : RUN /usr/local/bin/install-plugins.sh /opt/openshift/configuration/plugins.txt
- ---> Running in b36fa01e65b4
+ --->     Running in b36fa01e65b4
 Creating initial locks...
 Locking Checkmarx:8.6.0
 
