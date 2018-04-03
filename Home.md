@@ -7,3 +7,4 @@
 
 ***
 
+[ConsoleLog](ConsoleLog "ConsoleLog")
